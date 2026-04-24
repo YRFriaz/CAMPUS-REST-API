@@ -413,5 +413,4 @@ place. New endpoints get logging for free. If we ever want to disable
 logging for, say, health-check probes, that is a single `if` inside the
 filter rather than a sweeping change across the codebase. That is
 precisely the value proposition of filters in JAX-RS.
-#   C A M P U S - R E S T - A P I  
- 
+#
